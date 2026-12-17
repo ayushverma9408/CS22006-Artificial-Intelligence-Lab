@@ -15,21 +15,52 @@
 
 This repository contains laboratory assignments, practical implementations, explanations, and experiment results for **Artificial Intelligence Lab (CS22006)**, part of the Semester IV B.Tech. CSE curriculum at NIT Silchar.
 
-**Repository focus:** Practical implementation and experimentation with AI problem-solving methods and intelligent techniques.
+**Repository focus:** Implementing intelligent-agent concepts, search and planning methods, logical inference, game-playing algorithms, and introductory machine-learning models.
+
+**L–T–P–C:** `0-0-3-1.5`
 
 **Primary tools/language:** Python (unless an assignment specifies otherwise)
 
-## Topics covered
 
-The exact experiments will be added as the official lab sheets and instructions are received. The following is a subject-level guide, not a claim that every topic has already been assigned.
+## Official syllabus
 
-- State-space representation and search
-- Uninformed and informed search
-- Heuristic methods
-- Constraint satisfaction (if assigned)
-- Game-playing and adversarial search
-- Knowledge representation and reasoning
-- Machine-learning experiments (if assigned)
+**Course:** Artificial Intelligence Laboratory  
+**Programme:** B.Tech. Computer Science and Engineering · Fourth Semester · Professional Core Laboratory  
+**L–T–P–C:** `0-0-3-1.5`  
+**Prerequisite:** Not specified in the supplied syllabus.
+
+### Practical syllabus topics
+
+1. **Intelligent agents**
+   - Intelligent agents
+   - Types of environments
+2. **Uninformed search**
+   - Breadth-First Search (BFS)
+   - Depth-First Search (DFS)
+   - Uniform-Cost Search (UCS)
+   - Depth-Limited Search (DLS)
+3. **Informed search and problem solving**
+   - Best-First Search
+   - A* algorithm
+   - AO* algorithm
+4. **Classic AI problems**
+   - 8-Puzzle
+   - Tower of Hanoi
+   - Tic-Tac-Toe
+5. **Logic and inference**
+   - Propositional logic
+   - Predicate logic inference
+6. **Adversarial search**
+   - Minimax algorithm
+   - Alpha–Beta pruning
+7. **Machine learning**
+   - k-Nearest Neighbours (k-NN)
+   - Naïve Bayes
+   - Neural networks for classification
+
+### Implementation focus
+
+Each practical will explain the problem representation, algorithm steps, data structures, trace or search tree, result, and relevant complexity or model-evaluation measures.
 
 ## Repository structure
 
